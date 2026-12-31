@@ -114,10 +114,7 @@
 
 <img src="assets/h-scoreboard.svg" width="100%" alt="Scoreboard: live stats" />
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=workingpayload&show_icons=true&hide_border=true&bg_color=0d1117&title_color=4FD1A0&icon_color=4FD1A0&text_color=c9d1d9&ring_color=4FD1A0" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=workingpayload&layout=compact&hide_border=true&bg_color=0d1117&title_color=4FD1A0&text_color=c9d1d9" alt="Top languages" />
-</p>
+<img src="assets/stats.svg" width="100%" alt="Scoreboard: 10 stars, 21 repos, 0 forks, 15 followers. Top classes: TypeScript, JavaScript, Kotlin, Python, C#." />
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=workingpayload&hide_border=true&background=0d1117&ring=4FD1A0&fire=4FD1A0&currStreakLabel=4FD1A0&sideLabels=c9d1d9&dates=8b949e&currStreakNum=E6FFF5&sideNums=E6FFF5" alt="GitHub streak" />
 </p>
